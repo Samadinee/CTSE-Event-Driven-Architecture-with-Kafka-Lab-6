@@ -1,0 +1,3 @@
+com\example\orders\model\Order.class
+com\example\orders\controller\OrderController.class
+com\example\orders\OrderServiceApplication.class
