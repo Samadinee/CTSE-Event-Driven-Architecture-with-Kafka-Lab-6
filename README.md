@@ -1,21 +1,5 @@
 # Kafka KRaft Lab – Event-Driven Microservices Architecture
 
-## Architecture
-
-```
-Client (Postman)
-       ↓
-API Gateway  :8080
-       ↓
-Order Service :8081  ──publishes──▶  Kafka (KRaft) :9092
-                                            │
-                              ┌─────────────┴──────────────┐
-                              ▼                            ▼
-                   Inventory Service :8082     Billing Service :8083
-                   (consumes event –           (consumes event –
-                    updates stock)              generates invoice)
-```
-
 ## Services
 
 | Service           | Port | Role                          |
