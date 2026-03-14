@@ -1,7 +1,9 @@
 {
   "info": {
-    "name": "Kafka Lab – Event-Driven Microservices",
-    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+    "_postman_id": "5b72bf39-343c-4907-990f-b49ee4361b5a",
+    "name": "Lab 6 – Kafca Event-Driven Microservices",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "36902506"
   },
   "item": [
     {
@@ -9,7 +11,10 @@
       "request": {
         "method": "POST",
         "header": [
-          { "key": "Content-Type", "value": "application/json" }
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
         ],
         "body": {
           "mode": "raw",
@@ -18,18 +23,26 @@
         "url": {
           "raw": "http://localhost:8080/orders",
           "protocol": "http",
-          "host": ["localhost"],
+          "host": [
+            "localhost"
+          ],
           "port": "8080",
-          "path": ["orders"]
+          "path": [
+            "orders"
+          ]
         }
-      }
+      },
+      "response": []
     },
     {
       "name": "Create Order (direct – Order Service)",
       "request": {
         "method": "POST",
         "header": [
-          { "key": "Content-Type", "value": "application/json" }
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
         ],
         "body": {
           "mode": "raw",
@@ -38,37 +51,56 @@
         "url": {
           "raw": "http://localhost:8081/orders",
           "protocol": "http",
-          "host": ["localhost"],
+          "host": [
+            "localhost"
+          ],
           "port": "8081",
-          "path": ["orders"]
+          "path": [
+            "orders"
+          ]
         }
-      }
+      },
+      "response": []
     },
     {
       "name": "Order Service Health",
       "request": {
         "method": "GET",
+        "header": [],
         "url": {
           "raw": "http://localhost:8081/orders/health",
           "protocol": "http",
-          "host": ["localhost"],
+          "host": [
+            "localhost"
+          ],
           "port": "8081",
-          "path": ["orders", "health"]
+          "path": [
+            "orders",
+            "health"
+          ]
         }
-      }
+      },
+      "response": []
     },
     {
       "name": "API Gateway – Actuator Health",
       "request": {
         "method": "GET",
+        "header": [],
         "url": {
           "raw": "http://localhost:8080/actuator/health",
           "protocol": "http",
-          "host": ["localhost"],
+          "host": [
+            "localhost"
+          ],
           "port": "8080",
-          "path": ["actuator", "health"]
+          "path": [
+            "actuator",
+            "health"
+          ]
         }
-      }
+      },
+      "response": []
     }
   ]
 }
